@@ -1,0 +1,5 @@
+set - 
+out - 30h
+nov - 20h
+
+Total - 50h
